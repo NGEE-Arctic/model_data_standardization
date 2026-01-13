@@ -1,0 +1,32 @@
+{
+  "task": ["MEQ1", "MEQ2", "MEQ3", "CC1", "CC2", "CC3", "CC4", "IM1", "IM2", "IM3", "IM4", "IM5", "IM6"],
+  "domain": {
+    "Pan.Arctic.CAVM": "Pan-Arctic CAVM",
+    "AK.BEO": "Alaska Barrow Environmental Observatory",
+    "AK.SP.C71": "Alaska Seward Peninsula Council MM71",
+    "AK.SP.K64": "Alaska Seward Peninsula Kougarok MM64",
+    "AK.SP.T27": "Alaska Seward Peninsula Teller MM27",
+    "AK.SP.T47": "Alaska Seward Peninsula Teller MM47",
+    "AK.TFS": "Alaska Toolik Field Station",
+    "AK.TFS.UPK": "Alaska Toolik Field Station Upper Kuparuk",
+    "AK.TFS.IMC": "Alaska Toolik Field Station Imnaviat Creek",
+    "ASRS": "Abisko Scientific Research Station",
+	"BS": "Bayelva Station",
+    "SI": "Samoylov Island Research Station",
+    "TVC": "Trail Valley Creek Arctic Research Station"
+  },
+  "resolution": ["0.5deg", "0.25deg", "0.1deg", "0.01deg", "0.0025deg"],
+  "processes": {
+    "baseline": "baseline",
+	"H": "hydrology",
+	"S": "snow",
+    "V": "vegetation",
+    "B": "biogeochemistry"	
+  },
+  "forcing": {
+    "GSWP3": "Global Soil Wetness Project Phase 3",
+    "CRUJRA": "Climatic Research Unit and Japanese Reanalysis",
+    "ERA5": "ECMWF Reanalysis v5"
+  }
+}
+

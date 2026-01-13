@@ -1,0 +1,23 @@
+simulation_name: ELM.Master.E3SM_CC2_Pan.Arctic.CAVM_0.5deg_baseline-H_GSWP3_topo.on_ICB20TRCNPRDCTCBC
+archive_date: 2025-11-11
+description: >
+  Transient ELM simulation using GSWP3 meteorological forcing,
+  0.5° Pan-Arctic CAVM domain, topounit surface data, and ICB20TRCNPRDCTCBC compset.
+  Baseline run for CC2 IM evaluation (no IM's turned on).
+  (Jan 1901) - (Dec 2014), monthly output, hourly time steps.
+
+input_files:
+  domain: /gpfs/wolf2/cades/cli185/world-shared/e3sm/inputdata/share/domains/domain.clm
+  surface_data: /gpfs/wolf2/cades/cli185/world-shared/e3sm/inputdata/lnd/clm2/surfdata_map/topounit_surfdata_0.5x0.5_simyr1850.c20220204_cavm1d.nc
+  forcing: /gpfs/wolf2/cades/cli185/world-shared/e3sm/inputdata/atm/datm7/atm_forcing.datm7.GSWP3.0.5d.v2.c180716/cpl_bypass_full
+
+notes:
+  model: ELM from main E3SM project (v3.1.0), July 2025 
+  model_configuration: we have used topo-unit sub-grid structure, HOWEVER-- these results do not use topo-based downscaling of meterology from ELM_BLDNML_OPTS=-topounit build option
+  temporal: model runs with 1 hour timesteps. Here, we saved monthly history files (model state at end of month or aggregated variables over the month, e.g. fluxes or average states). We can obtain finer scale history files (e.g. daily) by rerunning with saved restart file.
+  spatial: computed on unstructured grid (1D), converted to 2D structured grid in post-processing. 2D grid shared here.
+
+machine: CADES-Baseline
+output_location: /gpfs/wolf2/cades/cli185/proj-shared/NGEE-ARCTIC-MPDS/managed/pan-arctic/simulations/ELM.Master.E3SM_CC2_Pan.Arctic.CAVM_0.5deg_baseline-H_GSWP3_topo.on_ICB20TRCNPRDCTCBC
+
+
